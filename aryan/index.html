@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from yadavrushits.web.app/ by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 24 Jul 2025 15:39:34 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aryan Singh - Digital Marketing Expert | Interactive Portfolio</title>
+    <meta name="description" content="Interactive portfolio of Aryan Singh, Digital Marketing Expert from Ahmedabad">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Three.js and Animation Libraries -->
+    <script src="cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="cdnjs.cloudflare.com/ajax/libs/three.js/r128/GLTFLoader.js"></script>
+    <script src="cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-avatar">
+                <div class="avatar-placeholder"></div>
+            </div>
+            <div class="loading-text">
+                <h2>Welcome To My Portfolio....</h2>
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+   <!-- Navigation -->
+<nav id="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <span>A.S.</span>
+        </div>
+
+        <div class="mobile-menu-toggle" id="mobile-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <!-- <li><a href="#certificates" class="nav-link">Certificates</a></li> -->
+
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+
+    <!-- 3D Scene Container -->
+    <div id="scene-container">
+        <canvas id="three-canvas"></canvas>
+    </div>
+
+    <!-- Avatar Speech Bubble -->
+    <div id="speech-bubble" class="hidden">
+        <div class="speech-content">
+            <p id="speech-text"></p>
+        </div>
+        <div class="speech-arrow"></div>
+    </div>
+
+
+
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="section-content">
+                <div class="intro-content">
+                    <h1 class="main-title">
+                        <span class="title-line">ARYAN</span>
+                        <span class="title-line">SINGH</span>
+                    </h1>
+                    <p class="subtitle">Digital Marketing Expert • SEO Specialist • Web Developer</p>
+                    <p class="location">📍 Ahmedabad, Gujarat, India</p>
+                    <div class="cta-buttons">
+                        <button class="btn primary" onclick="scrollToSection('projects')">
+                            <i class="fas fa-code"></i> View Projects
+                        </button>
+                        <button class="btn secondary" onclick="scrollToSection('contact')">
+                            <i class="fas fa-envelope"></i> Get In Touch
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-content">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3>Student at Smt. Mithibai College</h3>
+                        <p>Myself <b>Aryan Singh</b>, currently pursuing Bachelor of Commerce at Smt. Mithibai Motiram Kundnani College of Commerce & Economics. I am passionate about Digital Marketing and always eager to learn new skills and gain practical experience!</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Digital Marketing Expert</h3>
+                        <p>Specializing in Digital Marketing with hands-on experience in Google Ads, SEO, and WordPress development. Managing campaigns across Facebook, Instagram, YouTube, LinkedIn, email and WhatsApp marketing using AI tools and data-driven strategies.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Creative & Curious</h3>
+                        <p>A creative and curious learner who continuously strives to stay updated with the latest industry trends. My approach focuses on delivering high-quality work that meets client expectations and provides a competitive advantage.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+             <!-- Skills Section -->
+             <section id="skills" class="section">
+                <div class="section-content">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="skills-container">
+                        <div class="skill-category">
+                            <h3>📊 Core Skills</h3>
+                            <div class="skill-grid">
+                                <div class="skill-item" data-level="90">
+                                    <i class="fas fa-search"></i>
+                                    <span>SEO</span>
+                                </div>
+                                <div class="skill-item" data-level="88">
+                                    <i class="fas fa-ad"></i>
+                                    <span>SEM</span>
+                                </div>
+                                <div class="skill-item" data-level="85">
+                                    <i class="fas fa-share-alt"></i>
+                                    <span>SMM</span>
+                                </div>
+                                <div class="skill-item" data-level="82">
+                                    <i class="fas fa-file-alt"></i>
+                                    <span>Content Marketing</span>
+                                </div>
+                                <div class="skill-item" data-level="80">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Email Marketing</span>
+                                </div>
+                                <div class="skill-item" data-level="75">
+                                    <i class="fas fa-link"></i>
+                                    <span>Affiliate Marketing</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h3>🛠️ Tools & Platforms</h3>
+                            <div class="skill-grid">
+                                <div class="skill-item" data-level="92">
+                                    <i class="fab fa-google"></i>
+                                    <span>Google Ads</span>
+                                </div>
+                                <div class="skill-item" data-level="88">
+                                    <i class="fab fa-facebook"></i>
+                                    <span>Meta Ads</span>
+                                </div>
+                                <div class="skill-item" data-level="85">
+                                    <i class="fab fa-wordpress"></i>
+                                    <span>WordPress</span>
+                                </div>
+                                <div class="skill-item" data-level="80">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>Google Analytics</span>
+                                </div>
+                                <div class="skill-item" data-level="78">
+                                    <i class="fas fa-search"></i>
+                                    <span>Google Search Console</span>
+                                </div>
+                                <div class="skill-item" data-level="85">
+                                    <i class="fas fa-palette"></i>
+                                    <span>Canva</span>
+                                </div>
+                                <div class="skill-item" data-level="75">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <span>Mailchimp</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h3>📈 Specialized Skills</h3>
+                            <div class="skill-grid">
+                                <div class="skill-item" data-level="88">
+                                    <i class="fas fa-key"></i>
+                                    <span>Keyword Research</span>
+                                </div>
+                                <div class="skill-item" data-level="85">
+                                    <i class="fas fa-tasks"></i>
+                                    <span>Competitor Analysis</span>
+                                </div>
+                                <div class="skill-item" data-level="82">
+                                    <i class="fas fa-code"></i>
+                                    <span>On-Page & Off-Page SEO</span>
+                                </div>
+                                <div class="skill-item" data-level="80">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    <span>Paid Ads Campaign</span>
+                                </div>
+                                <div class="skill-item" data-level="78">
+                                    <i class="fas fa-percentage"></i>
+                                    <span>CRO</span>
+                                </div>
+                                <div class="skill-item" data-level="75">
+                                    <i class="fas fa-funnel-dollar"></i>
+                                    <span>Funnel Building</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects-carousel">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>Digital Marketing Campaign Management</h3>
+                            <p>Comprehensive digital marketing campaigns across multiple platforms including Google Ads, Facebook, Instagram, and LinkedIn. Successfully managed SEO optimization and content marketing strategies for various clients.</p>
+                            <div class="project-tech">
+                                <span>Google Ads</span>
+                                <span>Meta Ads</span>
+                                <span>SEO</span>
+                                <span>Analytics</span>
+                                <span>WordPress</span>
+                            </div>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>E-commerce SEO Optimization</h3>
+                            <p>Complete SEO overhaul for e-commerce clients including keyword research, on-page optimization, competitor analysis, and conversion rate optimization. Resulted in significant increase in organic traffic and sales.</p>
+                            <div class="project-tech">
+                                <span>SEO</span>
+                                <span>Keyword Research</span>
+                                <span>CRO</span>
+                                <span>Analytics</span>
+                            </div>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <div class="project-info">
+                            <h3>Email & WhatsApp Marketing Automation</h3>
+                            <p>Implemented automated email and WhatsApp marketing campaigns using tools like Mailchimp. Created targeted funnels and segmentation strategies that improved engagement rates and customer retention.</p>
+                            <div class="project-tech">
+                                <span>Mailchimp</span>
+                                <span>Email Marketing</span>
+                                <span>WhatsApp Marketing</span>
+                                <span>Funnel Building</span>
+                            </div>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Digital Marketing Specialist</h3>
+                            <h4>Freelance / Self-Employed</h4>
+                            <span class="timeline-date">2023 - Present</span>
+                            <p>Managing comprehensive digital marketing campaigns across Google Ads, Facebook, Instagram, YouTube, and LinkedIn. Specializing in SEO optimization, content marketing, email marketing, and WhatsApp marketing strategies using AI tools and data-driven approaches.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>SEO & Content Marketing Projects</h3>
+                            <h4>Various Clients</h4>
+                            <span class="timeline-date">2023 - Present</span>
+                            <p>Successfully executed keyword research, competitor analysis, on-page and off-page SEO optimization for multiple clients. Implemented conversion rate optimization strategies and built effective marketing funnels that increased client revenue.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Education Section -->
+<section id="education" class="section">
+    <div class="section-content">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>Bachelor of Commerce</h3>
+            <h4>Smt. Mithibai Motiram Kundnani College, Mumbai</h4>
+            <span class="timeline-date">2023 - 2026</span>
+            <p>• Currently pursuing Bachelor of Commerce</p>
+          </div>
+        </div>
+  
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>HSC (Higher Secondary Certificate)</h3>
+            <h4>Green Lawns School, Ahmedabad</h4>
+            <span class="timeline-date">2023</span>
+          </div>
+        </div>
+  
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <h3>SSC (Secondary School Certificate)</h3>
+            <h4>Green Lawns School, Ahmedabad</h4>
+            <span class="timeline-date">2021</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Certificates Section -->
+  <!-- <section id="certificates" class="section">
+    <div class="section-content">
+      <h2 class="section-title">Certificates</h2>
+      <div class="cert-card">
+        <ul class="cert-list">
+          <li>Python Complete Course & Flask Framework – Udemy (2025)</li>
+          <li>Databases with Python – Udemy (2025)</li>
+          <li>Learn Python with ChatGPT – Udemy (2024)</li>
+          <li>Cybersecurity Awareness – HP Life (2024)</li>
+          <li>Cloud Computing Basics – Udemy (2024)</li>
+          <li>JavaScript Projects – Udemy (2024)</li>
+          <li>Data Science & Analytics – HP Life (2024)</li>
+          <li>ChatGPT in Data Science – Udemy (2023)</li>
+          <li>AI Skills – Future Learn & Accenture (2023)</li>
+          <li>Google Analytics Certified – Google (2023)</li>
+          <li>HTML, CSS & JS – Udemy (2023)</li>
+          <li><strong>+20 more certificates acquired</strong></li>
+        </ul>
+        <div style="text-align:center; margin-top: 2rem;">
+          <a class="btn primary" href="#" download>
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </section> -->
+  
+  
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <a href="mailto:aryansingh13570@gmail.com">aryansingh13570@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <span>Ahmedabad, Gujarat, India</span>
+                            </div>
+                        </div>
+                        <div class="download-resume-item" style="text-align: center; margin-top: 2rem;">
+                            <a class="btn primary" href="Aryan CV.pdf" download>
+                                <i class="fas fa-download"></i> Download Resume
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contact-form" method="post">
+                            <div class="form-group">
+                                <input type="text" id="name" name="data[Name]" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="data[Email]" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="data[Message]" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn primary">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Particle System -->
+    <div id="particles"></div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <div class="footer-copyright">
+        © 2025 Aryan Singh | Created by <a href="https://sahilsharma70.netlify.app" target="_blank" style="color: #06b6d4; text-decoration: none;">Sahil Sharma</a>
+    </div>
+    
+    
+</body>
+
+<!-- Mirrored from yadavrushits.web.app/ by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 24 Jul 2025 15:39:41 GMT -->
+</html>
